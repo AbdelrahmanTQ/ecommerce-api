@@ -4,7 +4,10 @@ using System.Text;
 
 namespace Ecom.Core.Entities
 {
-    internal class BaseEntity
+    public class BaseEntity<T>
     {
+        public T Id { get; set;  }
+
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
     }
 }

@@ -1,4 +1,6 @@
 
+using Ecom.Infrastructure;
+
 namespace Ecom.API
 {
     public class Program
@@ -13,7 +15,7 @@ namespace Ecom.API
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
-
+            builder.Services.AddInfrastructure(builder.Configuration);
 
 
             var app = builder.Build();
